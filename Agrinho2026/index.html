@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável - Inovação no Agronegócio Paraná</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="#lar" class="logo-area">
+                PRÓ-AGRO<span>SUSTENTÁVEL</span>
+            </a>
+            <button class="menu-toggle" id="mobile-menu-btn" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-links">
+                <li class="nav-item active"><a href="#lar">Lar</a></li>
+                <li class="nav-item"><a href="#gestao">Gestão</a></li>
+                <li class="nav-item"><a href="#agrinho">Agrinho</a></li>
+                <li class="nav-item"><a href="#preservacao">Preservação</a></li>
+                <li class="nav-item">
+                    <a href="javascript:void(0)" class="profile-nav-btn" id="auth-nav-trigger" onclick="toggleAuthAction()">Login</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="lar" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tag">Concurso de Inovação do Agronegócio - Paraná 2026</span>
+                <h1>Agro forte, futuro sustentável:<br><span>equilíbrio entre produção e meio ambiente</span></h1>
+                <div class="hero-lema">
+                    "Grandes transformações começam com ideias conscientes e atitudes inovadoras. Unindo o protagonismo da nova geração ao poder da tecnologia, este aplicativo nasce para responder aos desafios reais enfrentados pelo produtor rural. Nosso propósito é apoiar o desenvolvimento de um agro moderno, forte e eficiente, que utiliza os recursos com sabedoria e protege o meio ambiente para as próximas gerações, liderando o caminho da sustentabilidade no Paraná."
+                </div>
+                <div class="hero-actions">
+                    <a href="#gestao" class="btn btn-primary">Acessar Painel do Produtor</a>
+                    <a href="#preservacao" class="btn btn-outline">Ver Práticas Ecológicas</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="modal-overlay" id="auth-modal">
+        <div class="modal-box">
+            <button class="modal-close" onclick="closeAuthModal()">&times;</button>
+            <h3 class="modal-title">Cadastro do Produtor Rural</h3>
+            <form id="registration-form" onsubmit="handleRegistration(event)">
+                <div class="form-group">
+                    <label for="full-name">Nome Completo</label>
+                    <input type="text" id="full-name" class="form-control" placeholder="Ex: João da Silva" required>
+                </div>
+                <div class="form-group">
+                    <label for="cpf-input">CPF</label>
+                    <input type="text" id="cpf-input" class="form-control" placeholder="000.000.000-00" required>
+                </div>
+                <div class="form-group">
+                    <label for="email-input">E-mail</label>
+                    <input type="email" id="email-input" class="form-control" placeholder="joao@campo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone-input">Telefone / WhatsApp</label>
+                    <input type="tel" id="phone-input" class="form-control" placeholder="(41) 99999-0000" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Salvar e Entrar no Painel</button>
+            </form>
+        </div>
+    </div>
+
+    <section id="gestao" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Gestão Inteligente do Agricultor</h2>
+            <p class="section-subtitle">Monitore a eficiência produtiva, insumos aplicados e o nível de conservação ambiental de sua propriedade rural.</p>
+            
+            <div class="dashboard-layout">
+                <div class="dashboard-main">
+                    
+                    <div class="dashboard-card">
+                        <h3 class="card-title-dash">📈 Indicadores de Produtividade & Sustentabilidade</h3>
+                        <div class="charts-container">
+                            <div class="chart-box">
+                                <div class="chart-box-title">Consumo de Água por Hectare (Litros/m²)</div>
+                                <div class="bar-chart">
+                                    <div class="bar-wrapper"><div class="bar-fill" data-value="85%" style="height: 85%;"></div><div class="bar-label">Jan</div></div>
+                                    <div class="bar-wrapper"><div class="bar-fill" data-value="70%" style="height: 70%;"></div><div class="bar-label">Fev</div></div>
+                                    <div class="bar-wrapper"><div class="bar-fill" data-value="55%" style="height: 55%;"></div><div class="bar-label">Mar</div></div>
+                                    <div class="bar-wrapper"><div class="bar-fill" data-value="40%" style="height: 40%;"></div><div class="bar-label">Abr</div></div>
+                                </div>
+                            </div>
+                            <div class="chart-box">
+                                <div class="chart-box-title">Eficiência no Uso de Insumos Orgânicos</div>
+                                <div class="metrics-summary-list">
+                                    <div class="metric-progress-item">
+                                        <div class="metric-progress-header"><span>Adubação Verde</span><span>92%</span></div>
+                                        <div class="metric-progress-bar"><div class="metric-progress-fill" style="width: 92%;"></div></div>
+                                    </div>
+                                    <div class="metric-progress-item">
+                                        <div class="metric-progress-header"><span>Defensivos Biológicos</span><span>78%</span></div>
+                                        <div class="metric-progress-bar"><div class="metric-progress-fill" style="width: 78%;"></div></div>
+                                    </div>
+                                    <div class="metric-progress-item">
+                                        <div class="metric-progress-header"><span>Preservação de Solo</span><span>85%</span></div>
+                                        <div class="metric-progress-bar"><div class="metric-progress-fill" style="width: 85%;"></div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <h3 class="card-title-dash">💡 Diagnóstico e Feedbacks do Ecossistema</h3>
+                        <div class="feedback-grid">
+                            <div class="feedback-card fortes">
+                                <h4>Pontos Fortes</h4>
+                                <ul>
+                                    <li>Rotação de culturas ativa.</li>
+                                    <li>Baixo desperdício hídrico.</li>
+                                    <li>Uso correto de APP.</li>
+                                </ul>
+                            </div>
+                            <div class="feedback-card melhorar">
+                                <h4>O que falta melhorar</h4>
+                                <ul>
+                                    <li>Mapeamento de nitrogênio.</li>
+                                    <li>Cobertura morta no inverno.</li>
+                                    <li>Calibragem do maquinário.</li>
+                                </ul>
+                            </div>
+                            <div class="feedback-card dicas">
+                                <h4>Dicas de Eficiência</h4>
+                                <ul>
+                                    <li>Monitore via satélite.</li>
+                                    <li>Use biofertilizantes locais.</li>
+                                    <li>Participe do dia de campo.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <h3 class="card-title-dash">🌱 Registro Técnico de Culturas (Safras Ativas)</h3>
+                        <div class="plant-forms-container">
+                            
+                            <div class="plant-box">
+                                <div class="plant-box-header">
+                                    <span>Cultura Cadastrada A</span>
+                                    <span class="plant-box-number">1</span>
+                                </div>
+                                <div class="plant-form-grid">
+                                    <div class="form-group"><label>Nome da Planta</label><input type="text" class="form-control" value="Soja Transgênica / Convencional"></div>
+                                    <div class="form-group"><label>Insumos Utilizados</label><input type="text" class="form-control" value="Inoculante Bradyrhizobium"></div>
+                                    <div class="form-group"><label>Quantidade de Insumos</label><input type="text" class="form-control" value="150 mL / ha"></div>
+                                    <div class="form-group"><label>Quantidade de Água</label><input type="text" class="form-control" value="Manejo por gotejamento controlado"></div>
+                                    <div class="form-group"><label>Tipo de Adubo</label><input type="text" class="form-control" value="Fosfato Natural + Orgânico"></div>
+                                    <div class="form-group"><label>Área Plantada (Alqueires)</label><input type="text" class="form-control" value="45"></div>
+                                </div>
+                            </div>
+
+                            <div class="plant-box">
+                                <div class="plant-box-header">
+                                    <span>Cultura Cadastrada B</span>
+                                    <span class="plant-box-number">2</span>
+                                </div>
+                                <div class="plant-form-grid">
+                                    <div class="form-group"><label>Nome da Planta</label><input type="text" class="form-control" value="Milho Safrinha"></div>
+                                    <div class="form-group"><label>Insumos Utilizados</label><input type="text" class="form-control" value="N-P-K Formulação Especial"></div>
+                                    <div class="form-group"><label>Quantidade de Insumos</label><input type="text" class="form-control" value="280 kg / ha"></div>
+                                    <div class="form-group"><label>Quantidade de Água</label><input type="text" class="form-control" value="Regime de chuvas natural"></div>
+                                    <div class="form-group"><label>Tipo de Adubo</label><input type="text" class="form-control" value="Mineral Estabilizado"></div>
+                                    <div class="form-group"><label>Área Plantada (Alqueires)</label><input type="text" class="form-control" value="30"></div>
+                                </div>
+                            </div>
+
+                            <div class="plant-box">
+                                <div class="plant-box-header">
+                                    <span>Cultura Cadastrada C</span>
+                                    <span class="plant-box-number">3</span>
+                                </div>
+                                <div class="plant-form-grid">
+                                    <div class="form-group"><label>Nome da Planta</label><input type="text" class="form-control" placeholder="Ex: Trigo Safrinha"></div>
+                                    <div class="form-group"><label>Insumos Utilizados</label><input type="text" class="form-control" placeholder="Ex: Defensivos biológicos"></div>
+                                    <div class="form-group"><label>Quantidade de Insumos</label><input type="text" class="form-control" placeholder="Ex: 2L por hectare"></div>
+                                    <div class="form-group"><label>Quantidade de Água</label><input type="text" class="form-control" placeholder="Ex: Irrigação por aspersão"></div>
+                                    <div class="form-group"><label>Tipo de Adubo</label><input type="text" class="form-control" placeholder="Ex: Cama de aviário compostada"></div>
+                                    <div class="form-group"><label>Área Plantada (Alqueires)</label><input type="text" class="form-control" placeholder="Ex: 15"></div>
+                                </div>
+                            </div>
+
+                            <div class="plant-box">
+                                <div class="plant-box-header">
+                                    <span>Cultura Cadastrada D</span>
+                                    <span class="plant-box-number">4</span>
+                                </div>
+                                <div class="plant-form-grid">
+                                    <div class="form-group"><label>Nome da Planta</label><input type="text" class="form-control" placeholder="Ex: Feijão Preto"></div>
+                                    <div class="form-group"><label>Insumos Utilizados</label><input type="text" class="form-control" placeholder="Ex: Micronutrientes quelatados"></div>
+                                    <div class="form-group"><label>Quantidade de Insumos</label><input type="text" class="form-control" placeholder="Ex: 500g / ha"></div>
+                                    <div class="form-group"><label>Quantidade de Água</label><input type="text" class="form-control" placeholder="Ex: Pivô central intermitente"></div>
+                                    <div class="form-group"><label>Tipo de Adubo</label><input type="text" class="form-control" placeholder="Ex: Organomineral líquido"></div>
+                                    <div class="form-group"><label>Área Plantada (Alqueires)</label><input type="text" class="form-control" placeholder="Ex: 10"></div>
+                                </div>
+                            </div>
+
+                            <div class="plant-box">
+                                <div class="plant-box-header">
+                                    <span>Cultura Cadastrada E</span>
+                                    <span class="plant-box-number">5</span>
+                                </div>
+                                <div class="plant-form-grid">
+                                    <div class="form-group"><label>Nome da Planta</label><input type="text" class="form-control" placeholder="Ex: Pastagem de Brachiaria"></div>
+                                    <div class="form-group"><label>Insumos Utilizados</label><input type="text" class="form-control" placeholder="Ex: Calcário dolomítico"></div>
+                                    <div class="form-group"><label>Quantidade de Insumos</label><input type="text" class="form-control" placeholder="Ex: 2 toneladas / ha"></div>
+                                    <div class="form-group"><label>Quantidade de Água</label><input type="text" class="form-control" placeholder="Ex: Base pluvial controlada"></div>
+                                    <div class="form-group"><label>Tipo de Adubo</label><input type="text" class="form-control" placeholder="Ex: Nitrogenado de liberação lenta"></div>
+                                    <div class="form-group"><label>Área Plantada (Alqueires)</label><input type="text" class="form-control" placeholder="Ex: 25"></div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="dashboard-sidebar">
+                    <div class="dashboard-card" style="position: sticky; top: 110px;">
+                        <h3 class="card-title-dash" id="profile-card-title">👤 Perfil do Produtor</h3>
+                        <div id="profile-box-placeholder">
+                            <p style="font-size: 0.9rem; color: var(--muted-text); margin-bottom: 15px;">Você está visualizando a plataforma no modo visitante.</p>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="openAuthModal()">Cadastrar minha Propriedade</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="agrinho" class="section-padding agrinho-section">
+        <div class="container">
+            <div class="agrinho-badge-container">
+                <div class="agrinho-logo-simulated">AGRINHO</div>
+            </div>
+            <h2 class="section-title">Parceria com o Programa Agrinho (SENAR-PR)</h2>
+            <p class="section-subtitle">A maior iniciativa de responsabilidade social do Sistema FAEP/SENAR-PR, integrando a educação básica das escolas do campo com a rotina e o sucesso sustentável das famílias rurais do Paraná.</p>
+            
+            <div class="agrinho-pillars">
+                <div class="pillar-card">
+                    <div class="pillar-icon">🎓</div>
+                    <h3>Educação</h3>
+                    <p>Propaga o pensamento crítico e constrói o saber prático diretamente nas salas de aula das escolas paranaenses.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">🍃</div>
+                    <h3>Sustentabilidade</h3>
+                    <p>Ensina os futuros e atuais produtores a trabalharem em harmonia com a preservação do meio ambiente e biodiversidade.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">🤝</div>
+                    <h3>Cidadania</h3>
+                    <p>Fortalece os direitos, deveres e a inclusão social, consolidando a dignidade da comunidade e o orgulho do homem do campo.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">🚀</div>
+                    <h3>Inovação</h3>
+                    <p>Conecta as metodologias digitais ao ecossistema rural, desenvolvendo novas soluções para as demandas reais da agropecuária.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="preservacao" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Manual Prático de Preservação</h2>
+            <p class="section-subtitle">Diretrizes ecológicas essenciais para guiar as tomadas de decisão diárias nas lavouras do estado, unindo alta produtividade ao respeito ambiental.</p>
+            
+            <div class="preservation-grid">
+                <div class="guide-card">
+                    <div class="guide-banner-simulated">🚜</div>
+                    <div class="guide-body">
+                        <h3>Manejo de Solo</h3>
+                        <ul>
+                            <li><strong>Plantio Direto:</strong> Conserva a palhada anterior e evita a erosão e degradação da camada superficial.</li>
+                            <li><strong>Curvas de Nível:</strong> Retém as enxurradas e protege os micro-nutrientes do solo agricultável.</li>
+                            <li><strong>Rotação de Culturas:</strong> Alternância inteligente que quebra ciclos de pragas e enriquece a terra de forma natural.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-banner-simulated">💧</div>
+                    <div class="guide-body">
+                        <h3>Economia de Água</h3>
+                        <ul>
+                            <li><strong>Irrigação de Precisão:</strong> Sistemas automatizados por gotejamento que reduzem o desperdício em até 40%.</li>
+                            <li><strong>Reuso Pluvial:</strong> Captação da água da chuva em cisternas para lavagem de maquinários e fertirrigação.</li>
+                            <li><strong>Proteção de Fontes:</strong> Preservação rigorosa de matas ciliares ao redor de nascentes da propriedade rural.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-banner-simulated">🌱</div>
+                    <div class="guide-body">
+                        <h3>Uso de Insumos</h3>
+                        <ul>
+                            <li><strong>MIP Integrado:</strong> Controle biológico que reduz significativamente a necessidade de defensivos químicos.</li>
+                            <li><strong>Adubação Inteligente:</strong> Aplicação baseada em análises profundas de laboratório, evitando contaminações de lençóis.</li>
+                            <li><strong>Logística Reversa:</strong> Devolução integral e segura de embalagens vazias nos postos credenciados do Paraná.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>PRÓ-AGRO SUSTENTÁVEL</h3>
+                    <p>Tecnologia e consciência unidas para consolidar o Paraná como a principal referência nacional em agropecuária sustentável, forte e eficiente.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#lar">Início / Lar</a></li>
+                        <li><a href="#gestao">Gestão e Dashboard</a></li>
+                        <li><a href="#agrinho">Iniciativa Agrinho</a></li>
+                        <li><a href="#preservacao">Práticas de Preservação</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Concurso Paraná</h4>
+                    <ul>
+                        <li><a href="javascript:void(0)">Secretaria de Inovação</a></li>
+                        <li><a href="javascript:void(0)">Desenvolvimento Rural</a></li>
+                        <li><a href="javascript:void(0)">SENAR - PR</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Plataforma Agro Forte, Futuro Sustentável. Desenvolvido para o Concurso Estadual de Inovação do Agronegócio.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
